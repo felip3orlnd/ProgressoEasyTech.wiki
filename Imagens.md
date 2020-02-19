@@ -1,0 +1,1 @@
+![image](file:///home/informatica1/Desktop/EasyTech/DiagramaOriginal.png)
